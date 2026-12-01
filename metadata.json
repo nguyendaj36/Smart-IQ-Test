@@ -1,0 +1,6 @@
+{
+  "name": "Smart IQ Test",
+  "description": "Offline-capable Android IQ testing, topic and difficulty practice, analytics, achievements, and optional AI question explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

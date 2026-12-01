@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Smart IQ Test</string>
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_practice">Luyện tập</string>
+    <string name="nav_stats">Thống kê</string>
+    <string name="nav_profile">Hồ sơ</string>
+    <string name="hero_banner_desc">Hình minh họa trí tuệ Smart IQ Test</string>
+    <string name="daily_art_desc">Hình minh họa thử thách IQ hằng ngày</string>
+    <string name="back_button_desc">Quay lại</string>
+    <string name="settings_button_desc">Cài đặt ứng dụng</string>
+    <string name="ai_tutor_desc">Trợ lý AI giải thích câu hỏi</string>
+    <string name="flag_question_desc">Đánh dấu câu hỏi để xem lại</string>
+    <string name="navigator_button_desc">Mở danh sách câu hỏi</string>
+</resources>
